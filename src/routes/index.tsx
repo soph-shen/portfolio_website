@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Github, Linkedin, Mail, ExternalLink } from "lucide-react";
-import portrait from "@/assets/sophia-wider-portrait.webp";
+import portrait from "@/assets/sophia-profile.webp";
 
 export const Route = createFileRoute("/")({
   component: Index,
